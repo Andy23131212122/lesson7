@@ -8,6 +8,7 @@ class Test3 {
 
     void abc(int a) {
         System.out.println(b);
+        System.out.println(a);
         System.out.println(this.a);
         System.out.println(Test3.b);
     }
@@ -17,4 +18,4 @@ class Test3 {
         t.abc(4);
     }
 }
-//я посчитал b=2. a=4. a=1. b=2 зачем-то лишнюю а
+//я посчитал b=2. a=4. a=1. b=2
