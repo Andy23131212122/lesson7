@@ -8,7 +8,7 @@ public class Dz {
         case 4: System.out.println("апрель - 30 дней");break;
         case 5: System.out.println("май - 31 день");break;
         case 6: System.out.println("июнь - 30 дней");break;
-        case 7: System.out.println("июль - 31 день");
+        case 7: System.out.println("июль - 31 день");break;
         case 8: System.out.println("август - 31 день");break;
         case 9: System.out.println("сентябрь - 30 дней");break;
         case 10: System.out.println("октябрь - 31 день");break;
