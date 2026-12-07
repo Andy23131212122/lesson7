@@ -61,7 +61,7 @@ public class Dz_student_v3 {
         public static void main (String[]kdfkd){
             Student st1 = new Student("Vasya", 1, 9.5);
             Student st2 = new Student("Zaur", 1, 9.5);
-            method1(st1, st2); // почему тут (st1,st2, а в методе s1,s2) ?
+            method1(st1, st2); 
         }
 
 }
