@@ -14,8 +14,6 @@ public class Dz2_student_equals {
         }else {System.out.println("студенты не равны " +s1 + " и " + s2);}
     }
 
-
-
     public static void main(String[] args){
         Student st1 = new Student("Vasya", 3, 9.4);
         Student st2 = new Student("Zaur", 2, 8.6);

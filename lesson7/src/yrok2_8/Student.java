@@ -33,6 +33,5 @@ public class Student {
         changeName(st2);
         System.out.println(st2.name+" это оригинал st2 main измененный из метода changeName");
 
-
     }
 }
