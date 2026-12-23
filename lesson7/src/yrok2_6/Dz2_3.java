@@ -1,5 +1,5 @@
 package yrok2_6;
-
+/**
 public class Dz2_3 {
 }
 class Test1 {
@@ -16,3 +16,4 @@ class Test1 {
         t.abc(3);
     }
 }
+*/
